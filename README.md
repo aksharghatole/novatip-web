@@ -1,6 +1,6 @@
 # novatip-web
 
-Next.js 14 frontend for Novatip.
+Next.js 15 frontend for Novatip.
 
 ## Stack
 Next.js 14 App Router, TypeScript 5, Tailwind CSS 3, Freighter via @novatip/sdk, qrcode.react, canvas-confetti, React context.
