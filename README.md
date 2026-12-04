@@ -8,7 +8,7 @@ Next.js 14 App Router, TypeScript 5, Tailwind CSS 3, Freighter via @novatip/sdk,
 ## Local Development
 Prerequisites: Node.js 20 (pinned in `.nvmrc`, matching CI — run `nvm use`), novatip-backend on port 3001, Freighter browser extension
 
-    npm install
+    npm ci
     cp .env.example .env.local
     npm run dev
 
