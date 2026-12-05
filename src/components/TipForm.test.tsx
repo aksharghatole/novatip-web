@@ -95,6 +95,11 @@ describe("TipForm – default state", () => {
     expect(await screen.findByText(/Balance: \$100\.00/)).toBeInTheDocument();
     expect(screen.getByRole("textbox", { name: /optional tip message/i })).toHaveValue("");
     expect(screen.getByText("0/280 bytes")).toBeInTheDocument();
+    expect(screen.getByRole("textbox", { name: /optional tip message/i })).toHaveAttribute(
+      "aria-describedby",
+      "tip-message-byte-count",
+    );
+    expect(screen.getByText("0/280 bytes")).toHaveAttribute("id", "tip-message-byte-count");
     expect(sendButton()).toBeEnabled();
     expect(screen.queryByText(/no recipients configured/i)).not.toBeInTheDocument();
   });

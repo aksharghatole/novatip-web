@@ -206,8 +206,9 @@ export function TipForm({ jarId, slug, splits = [] }: TipFormProps) {
                        focus:outline-none focus:ring-2 focus:ring-brand-500/50
                        transition-all duration-200 disabled:opacity-50"
             aria-label="Optional tip message"
+            aria-describedby="tip-message-byte-count"
           />
-          <p className={`text-right text-xs ${messageBytes > MAX_MESSAGE_BYTES ? "text-danger" : "text-fg-dim"}`}>
+          <p id="tip-message-byte-count" className={`text-right text-xs ${messageBytes > MAX_MESSAGE_BYTES ? "text-danger" : "text-fg-dim"}`}>
             {messageBytes}/{MAX_MESSAGE_BYTES} bytes
           </p>
         </div>
